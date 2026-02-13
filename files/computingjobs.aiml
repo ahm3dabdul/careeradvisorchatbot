@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="2.0">
+	<!-- insert your AIML categories here -->
+	<category>
+	    <pattern>Hi</pattern>
+	    <template>Hi, welcome! What is your name?</template>
+	</category>
+	<category>
+	    <pattern>My name is *</pattern>
+	    <template>Nice to meet you, <set name="username"><star /></set>. Are you here to see what jobs you qualify for today?</template>
+	</category>
+	<category>
+	    <pattern>Yes</pattern>
+	    <that>ARE YOU HERE TO SEE WHAT JOBS YOU QUALIFY FOR TODAY</that>
+	    <template><get name="username"/>, 
+	    below are some jobs that are in high demand and you qualify for to apply. Type 1-5 for more information about each. <split/>1- Front-End Development<split/> 2-Full-Stack Development
+	    <split/>3- Software Engeering<split/> 4 -Application Developement <split/>5- Back-End Development.<split/> </template>
+	</category>
+	<category>
+	    <pattern>1</pattern>
+	    <template>Front-End Development mainly focuses on coding the user-interface on a website or web application.</template>
+	</category>
+	<category>
+	    <pattern>2</pattern>
+	    <template>Full-Stack Development deals with both the front-end and back of web applications.</template>
+	</category>
+	<category>
+	    <pattern>3</pattern>
+	    <template>Software Engeering involves in building different software application for operating systems and for the web.</template>
+	</category>
+	<category>
+	    <pattern>4</pattern>
+	    <template>Application Developers make application for PC, MacOS, Linux, IOS, or Andriod.</template>
+	</category>
+	<category>
+	    <pattern>5</pattern>
+	    <template>Back End developemtn deals with databases and servers</template>
+	</category>
+</aiml>
